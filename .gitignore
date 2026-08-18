@@ -1,0 +1,10 @@
+# Code Composer Studio build output
+/Release/
+/Debug/
+
+# Compiled/generated build artifacts
+*.obj
+*.out
+*.bin
+*.map
+*.d
